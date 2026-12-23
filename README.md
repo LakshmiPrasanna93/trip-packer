@@ -1,8 +1,8 @@
 # Trip Packer
 
-Tell it how long you're away, the weather, your plans and your bag's weight limit. It writes a packing list that fits.
+> **Trip Packer is now part of [Style Compass](https://github.com/LakshmiPrasanna93/style-compass).** It names the clothes to take from your own wardrobe. [Try the new version](https://lakshmiprasanna93.github.io/style-compass/trip.html). This repo is kept for reference and no longer updated.
 
-[Try it](https://lakshmiprasanna93.github.io/trip-packer/)
+Tell it how long you're away, the weather, your plans and your bag's weight limit. It writes a packing list that fits.
 
 ## What makes it different from a checklist
 
